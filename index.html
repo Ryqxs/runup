@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RunUp</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#170a2e">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="RunUp">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+@font-face { font-family: Anton; src: url(anton.ttf); font-display: block; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: #170a2e; overscroll-behavior: none; position: fixed; inset: 0; }
+body, canvas { touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+#game { position: fixed; left: 0; top: 0; width: 100vw; height: 100vh; height: 100dvh; display: block; outline: none; background: #170a2e; }
+#front { position: fixed; inset: 0; background: #170a2e url(key.jpg) center / cover no-repeat; transition: opacity .35s; cursor: pointer; border: 0; padding: 0; width: 100%; }
+#front.gone { opacity: 0; pointer-events: none; }
+#logo { display: none; position: absolute; left: 50%; top: 7%; width: min(78vw, 520px); transform: translateX(-50%) rotate(-3deg); filter: drop-shadow(0 6px 0 #ff1477) drop-shadow(0 0 1px #12061f); }
+#foot { position: absolute; left: 0; right: 0; bottom: max(7%, 22px); display: flex; justify-content: center; }
+#plate { position: relative; width: min(460px, 78vw); height: 58px; background: #160b28; border: 3px solid #22e3e6; transform: skewX(-9deg); overflow: hidden; box-shadow: 0 6px 0 rgba(10,4,20,.65); }
+#bar { position: absolute; inset: 0 auto 0 0; width: 0; background: #ff1477; }
+#word { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; transform: skewX(9deg); color: #fff2dc; font: 24px/1 Anton, Impact, sans-serif; letter-spacing: .02em; text-transform: uppercase; font-variant-numeric: tabular-nums; }
+.ready #plate { background: #ccff12; border-color: #160b28; animation: beat .9s ease-in-out infinite; }
+.ready #bar { display: none; }
+.ready #word { color: #160b28; font-size: 28px; }
+.trouble { cursor: default; }
+.trouble #plate { height: auto; width: min(560px, 88vw); border-color: #ff1477; }
+.trouble #bar { display: none; }
+.trouble #word { position: static; padding: 16px 26px; text-transform: none; font-size: 19px; line-height: 1.35; text-align: center; }
+@keyframes beat { 50% { transform: skewX(-9deg) scale(1.05); } }
+@media (prefers-reduced-motion: reduce) { .ready #plate { animation: none; } }
+@media (orientation: portrait) { #front { background-position: 71% center; } #logo { display: block; } }
+@media (max-height: 420px) { #plate { height: 46px; } #word { font-size: 20px; } .ready #word { font-size: 23px; } }
+</style>
+</head>
+<body>
+<canvas id="game" tabindex="-1"></canvas>
+<button id="front" type="button" aria-label="Play RunUp">
+  <img id="logo" src="logo.png" alt="">
+  <span id="foot"><span id="plate"><span id="bar"></span><span id="word" role="status">Loading</span></span></span>
+</button>
+<script src="page.js?7881dc6c700e"></script>
+</body>
+</html>

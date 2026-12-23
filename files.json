@@ -1,0 +1,55 @@
+{
+ "version": "202612230208",
+ "phone": {
+  "bytes": 90868167,
+  "framework": {
+   "size": 340367,
+   "parts": [
+    "files/phone-framework-eb1c2d57c63b.bin"
+   ]
+  },
+  "wasm": {
+   "size": 26980958,
+   "parts": [
+    "files/phone-wasm-4e6d99ba2f38.bin"
+   ]
+  },
+  "data": {
+   "size": 90594266,
+   "parts": [
+    "files/phone-data-37854016d76b.bin",
+    "files/phone-data-640862c4c314.bin",
+    "files/phone-data-3d942b92388e.bin",
+    "files/phone-data-64e322475230.bin"
+   ]
+  },
+  "loader": "files/phone-loader-2e94a2825139.js"
+ },
+ "pc": {
+  "bytes": 126492021,
+  "framework": {
+   "size": 340367,
+   "parts": [
+    "files/pc-framework-eb1c2d57c63b.bin"
+   ]
+  },
+  "wasm": {
+   "size": 26980958,
+   "parts": [
+    "files/pc-wasm-4e6d99ba2f38.bin"
+   ]
+  },
+  "data": {
+   "size": 132147728,
+   "parts": [
+    "files/pc-data-34e183171baa.bin",
+    "files/pc-data-a9aa6c571b09.bin",
+    "files/pc-data-fd7d1d7ca0f6.bin",
+    "files/pc-data-ef8048ad4091.bin",
+    "files/pc-data-144be4c197d8.bin",
+    "files/pc-data-93058ff7dcfd.bin"
+   ]
+  },
+  "loader": "files/pc-loader-2e94a2825139.js"
+ }
+}
